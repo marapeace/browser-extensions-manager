@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <title>Frontend Mentor | Browser extensions manager UI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .attribution {
+        font-size: 0.6875rem;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <section class="logo">
+        <img src="./assets/images/logo.svg" alt="Browser Extensions Manager" />
+      </section>
+      <button id="themeToggle" aria-label="Toggle theme">
+        <img src="./assets/images/icon-sun.svg" alt="Light mode" />
+      </button>
+    </header>
+    <main>
+      <section class="top-section">
+        <h1>Extensions List</h1>
+        <section class="filters">
+          <button class="active" id="allBtn">All</button>
+          <button id="activeBtn">Active</button>
+          <button id="inactiveBtn">Inactive</button>
+        </section>
+      </section>
+      <section id="extensionsContainer">
+        
+      </section>
+    </main>
+    <footer class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by  <a href="#"></a>.
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
